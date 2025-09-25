@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Churrascaria Fogo no Prato</title>
+  <meta name="description" content="Churrascaria Fogo no Prato — Rodízio, cortes nobres e ambiente familiar. Venha experimentar!">
+  <!-- Open Graph (social preview) -->
+  <meta property="og:title" content="Churrascaria Fogo no Prato" />
+  <meta property="og:description" content="Rodízio completo com cortes selecionados e ambiente acolhedor." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="img/social-preview.jpg" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="img/favicon.ico" />
+  <!-- Google Analytics: substitua G-XXXXXXXXXX pelo seu ID -->
+  <!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  -->
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <h1>Churrascaria Fogo no Prato</h1>
+      <p class="slogan">O melhor rodízio da região!</p>
+    </div>
+  </header>
+
+  <nav class="main-nav">
+    <div class="wrap">
+      <a href="#sobre">Sobre</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#contato">Contato</a>
+    </div>
+  </nav>
+
+  <main>
+    <section id="sobre" class="wrap section">
+      <h2>Sobre Nós</h2>
+      <p>Fundada com paixão pela tradição do churrasco, a <strong>Fogo no Prato</strong> oferece carnes selecionadas, cortes nobres e um ambiente acolhedor para toda a família. Nosso objetivo é proporcionar uma experiência única de sabor e hospitalidade.</p>
+    </section>
+
+    <section id="cardapio" class="wrap section">
+      <h2>Cardápio</h2>
+      <div class="cardapio">
+        <div class="prato">
+          <h3>Rodízio Completo</h3>
+          <p>Mais de 15 cortes de carne, acompanhamentos e sobremesas.</p>
+        </div>
+        <div class="prato">
+          <h3>Picanha</h3>
+          <p>Suculenta e no ponto perfeito, servida na mesa.</p>
+        </div>
+        <div class="prato">
+          <h3>Fraldinha</h3>
+          <p>Tradicional e macia, assada lentamente no espeto.</p>
+        </div>
+        <div class="prato">
+          <h3>Acompanhamentos</h3>
+          <p>Arroz, saladas, feijoada, batata frita e muito mais.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" class="wrap section">
+      <h2>Galeria</h2>
+      <p>Substitua estas imagens pelas fotos do seu restaurante (pasta <code>img/</code>).</p>
+      <div class="grid">
+        <div class="img-placeholder">Foto 1</div>
+        <div class="img-placeholder">Foto 2</div>
+        <div class="img-placeholder">Foto 3</div>
+      </div>
+    </section>
+
+    <section id="contato" class="wrap section">
+      <h2>Contato</h2>
+      <p><strong>Endereço:</strong> Rua Exemplo, 123 – Centro</p>
+      <p><strong>Telefone:</strong> (31) 99999-9999</p>
+      <p><strong>Instagram:</strong> @fogonoprato</p>
+
+      <h3>Envie uma mensagem</h3>
+
+      <!--
+        FORM OPTIONS:
+        Option A (Formspree): replace YOUR_FORM_ID and uncomment action.
+        <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+
+        Option B (Netlify Forms): deploy on Netlify and keep data-netlify="true" (no action).
+      -->
+      <form name="contato" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="contato">
+        <p style="display:none;">
+          <label>Não preencher: <input name="bot-field"></label>
+        </p>
+        <p>
+          <label>Nome: <input type="text" name="name" required></label>
+        </p>
+        <p>
+          <label>E-mail: <input type="email" name="email" required></label>
+        </p>
+        <p>
+          <label>Mensagem:<br>
+          <textarea name="message" rows="4" required></textarea></label>
+        </p>
+        <p><button type="submit">Enviar</button></p>
+      </form>
+
+      <h3>Localização</h3>
+      <p>Substitua o iframe abaixo pelo embed do Google Maps do seu endereço.</p>
+      <div class="map">
+        <!-- Exemplo: substitua o src pelo embed do Google Maps -->
+        <iframe src="https://www.google.com/maps/embed?pb=" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2025 Churrascaria Fogo no Prato – Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <script>
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', function(e){
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({behavior:'smooth'});
+      });
+    });
+  </script>
+</body>
+</html>
